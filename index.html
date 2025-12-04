@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Application Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Online Job Application Form</h2>
+
+  <form id="jobForm" method="POST" action="submit.php" enctype="multipart/form-data">
+
+    <label>Full Name:</label>
+    <input type="text" name="fullname" id="fullname" required>
+
+    <label>Email:</label>
+    <input type="email" name="email" id="email" required>
+
+    <label>Mobile:</label>
+    <input type="text" name="mobile" id="mobile" required>
+
+    <label>Qualification:</label>
+    <input type="text" name="qualification" id="qualification" required>
+
+    <label>Experience (years):</label>
+    <input type="number" name="experience" id="experience" required>
+
+    <label>Skills:</label>
+    <input type="text" name="skills" id="skills" placeholder="e.g. HTML, CSS, JavaScript" required>
+
+    <label>Position Applied:</label>
+    <input type="text" name="position" id="position" required>
+
+    <label>Upload Resume:</label>
+    <input type="file" name="resume" id="resume" accept=".pdf,.doc,.docx">
+
+    <button type="submit">Submit</button>
+
+  </form>
+</div>
+
+<!-- Preview Box -->
+<div id="previewModal" class="preview-box">
+  <div class="preview-content">
+    <h3>Confirm Your Application</h3>
+    <p><b>Name:</b> <span id="pvName"></span></p>
+    <p><b>Email:</b> <span id="pvEmail"></span></p>
+    <p><b>Mobile:</b> <span id="pvMobile"></span></p>
+    <p><b>Qualification:</b> <span id="pvQualification"></span></p>
+    <p><b>Experience:</b> <span id="pvExperience"></span></p>
+    <p><b>Skills:</b> <span id="pvSkills"></span></p>
+    <p><b>Position:</b> <span id="pvPosition"></span></p>
+    <p><b>Resume:</b> <span id="pvResume"></span></p>
+
+    <button id="confirmBtn">Confirm & Submit</button>
+    <button id="closeBtn" class="cancel">Cancel</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
